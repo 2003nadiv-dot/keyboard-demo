@@ -1,0 +1,387 @@
+{
+  "title": "KEEL 75 Mechanical Keyboard",
+  "subtitle": "Interactive exploded view · concept product",
+  "package": "pro",
+  "model": "models/keel75.glb",
+  "units": "m",
+  "accent": "#7b5cff",
+  "scene": "showroom",
+  "autoSpin": false,
+  "explodeScale": 1.35,
+  "camera": {
+    "theta": 0.55,
+    "phi": 0.95
+  },
+  "parts": [
+    {
+      "node": "Keycaps",
+      "name": "Keycaps (84)",
+      "category": "Top",
+      "explode": [
+        0,
+        0.17,
+        0
+      ],
+      "description": "Low-profile double-shot keycaps. The legends are moulded in, so they never wear off."
+    },
+    {
+      "node": "Rotary_Knob",
+      "name": "Rotary knob",
+      "category": "Top",
+      "explode": [
+        0,
+        0.2,
+        0
+      ],
+      "description": "Knurled aluminium knob for volume. Press it to mute."
+    },
+    {
+      "node": "Switches",
+      "name": "Low-profile switches",
+      "category": "Switches",
+      "explode": [
+        0,
+        0.13,
+        0
+      ],
+      "description": "Hot-swappable linear switches, 45 gf. The clear top shows the spring and stem inside. Pull one out and plug in another, no soldering."
+    },
+    {
+      "node": "Stabilizers",
+      "name": "Stabilizers",
+      "category": "Switches",
+      "explode": [
+        0,
+        0.105,
+        0.02
+      ],
+      "description": "Keep the long keys (space, shift, enter, backspace) level wherever you press them."
+    },
+    {
+      "node": "Plate",
+      "name": "Aluminium plate",
+      "category": "Structure",
+      "explode": [
+        0,
+        0.09,
+        0
+      ],
+      "description": "CNC-cut aluminium plate with a hole for every switch. It holds them in place and sets the typing feel."
+    },
+    {
+      "node": "Gaskets",
+      "name": "Gasket strips",
+      "category": "Structure",
+      "explode": [
+        0,
+        0.075,
+        0
+      ],
+      "description": "Soft strips the plate floats on, for a cushioned, quieter typing feel."
+    },
+    {
+      "node": "Plate_Foam",
+      "name": "Plate foam",
+      "category": "Sound",
+      "explode": [
+        0,
+        0.06,
+        0
+      ],
+      "description": "Fills the gap between plate and PCB to remove hollow sounds."
+    },
+    {
+      "node": "PCB",
+      "name": "PCB (circuit board)",
+      "category": "Electronics",
+      "explode": [
+        0,
+        0.045,
+        0
+      ],
+      "description": "Reads every key press. Hot-swap sockets take the switches, and a small LED under each key lights it from below."
+    },
+    {
+      "node": "USB_Board",
+      "name": "USB-C board",
+      "category": "Electronics",
+      "explode": [
+        0.03,
+        0.035,
+        -0.05
+      ],
+      "description": "Separate board for the USB-C port, so a worn port can be replaced on its own."
+    },
+    {
+      "node": "Battery",
+      "name": "Battery (4,000 mAh)",
+      "category": "Electronics",
+      "explode": [
+        -0.04,
+        0.022,
+        -0.06
+      ],
+      "description": "Rechargeable battery for wireless use, up to several weeks between charges."
+    },
+    {
+      "node": "Case_Foam",
+      "name": "Case foam",
+      "category": "Sound",
+      "explode": [
+        0,
+        0.012,
+        0
+      ],
+      "description": "Dense foam on the case floor that deepens the sound of each key."
+    },
+    {
+      "node": "Case",
+      "name": "Aluminium case",
+      "category": "Structure",
+      "description": "CNC-machined, anodised aluminium case with a polished chamfer around the top edge.",
+      "explode": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "Weight",
+      "name": "Copper weight",
+      "category": "Structure",
+      "explode": [
+        0,
+        -0.035,
+        0.01
+      ],
+      "description": "Polished copper plate under the case. Adds heft so the keyboard feels solid and stays put."
+    },
+    {
+      "node": "Feet",
+      "name": "Rubber feet",
+      "category": "Structure",
+      "explode": [
+        0,
+        -0.025,
+        0
+      ],
+      "description": "Grip the desk so the keyboard doesn't slide while you type."
+    }
+  ],
+  "spin": [
+    {
+      "node": "Rotary_Knob",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "speed": 0.4
+    }
+  ],
+  "paint": [
+    {
+      "label": "Case",
+      "materials": [
+        "CaseAlu"
+      ]
+    },
+    {
+      "label": "Keycaps",
+      "materials": [
+        "CapLight"
+      ]
+    },
+    {
+      "label": "Modifiers",
+      "materials": [
+        "CapMod"
+      ]
+    },
+    {
+      "label": "Accents",
+      "materials": [
+        "CapAccent"
+      ]
+    }
+  ],
+  "editions": [
+    {
+      "label": "Midnight RGB",
+      "materials": {
+        "CaseAlu": {
+          "color": "#1b1c20",
+          "roughness": 0.4,
+          "metalness": 0.8
+        },
+        "CaseInner": {
+          "color": "#101114"
+        },
+        "Chamfer": {
+          "color": "#c4b5ff",
+          "roughness": 0.08,
+          "metalness": 1
+        },
+        "Knob": {
+          "color": "#2a2b31",
+          "roughness": 0.3,
+          "metalness": 0.9
+        },
+        "WeightPlate": {
+          "color": "#3a3c44"
+        },
+        "CapLight": {
+          "color": "#24262b"
+        },
+        "CapMod": {
+          "color": "#33363d"
+        },
+        "CapAccent": {
+          "color": "#7b5cff"
+        },
+        "SwitchStem": {
+          "color": "#7b5cff"
+        },
+        "Legend": {
+          "color": "#120f1c",
+          "emissive": "#8c63ff",
+          "emissiveIntensity": 3.2
+        },
+        "LED": {
+          "emissive": "#8a6bff",
+          "emissiveIntensity": 2.5
+        },
+        "SwitchTop": {
+          "color": "#b9a6ff",
+          "emissive": "#7048ff",
+          "emissiveIntensity": 1.6
+        }
+      }
+    }
+  ],
+  "baseEditionName": "Rose Gold",
+  "guide": [
+    {
+      "title": "Meet the KEEL 75",
+      "text": "A low-profile wireless keyboard with 84 keys. Press Next to take it apart layer by layer.",
+      "parts": [],
+      "view": "iso"
+    },
+    {
+      "title": "Pull off the knob and keycaps",
+      "text": "The rotary knob and all 84 keycaps pull straight up with a keycap puller.",
+      "parts": [
+        "Rotary_Knob",
+        "Keycaps"
+      ],
+      "focus": "Keycaps",
+      "view": "iso"
+    },
+    {
+      "title": "The switches",
+      "text": "Every key has its own switch. They are hot-swappable: pull them out and plug in new ones, no soldering.",
+      "parts": [
+        "Switches"
+      ],
+      "focus": "Switches",
+      "view": "iso"
+    },
+    {
+      "title": "Stabilizers for the long keys",
+      "text": "Wire stabilizers keep the space bar, shifts, enter and backspace level.",
+      "parts": [
+        "Stabilizers"
+      ],
+      "focus": "Stabilizers",
+      "view": "iso"
+    },
+    {
+      "title": "Plate and gaskets",
+      "text": "The aluminium plate holds the switches and floats on soft gasket strips for a cushioned feel.",
+      "parts": [
+        "Plate",
+        "Gaskets"
+      ],
+      "focus": "Plate",
+      "view": "iso"
+    },
+    {
+      "title": "Foam and circuit board",
+      "text": "Plate foam removes hollow sounds. Below it, the PCB reads every key press.",
+      "parts": [
+        "Plate_Foam",
+        "PCB"
+      ],
+      "focus": "PCB",
+      "view": "iso"
+    },
+    {
+      "title": "Power and connection",
+      "text": "The battery powers wireless use, and a separate USB-C board makes the port easy to replace.",
+      "parts": [
+        "Battery",
+        "USB_Board"
+      ],
+      "focus": "Battery",
+      "view": "iso"
+    },
+    {
+      "title": "Case foam and feet",
+      "text": "Dense foam lines the anodised case, a copper weight sits underneath, and rubber feet grip the desk. That's the whole keyboard, apart.",
+      "parts": [
+        "Case_Foam",
+        "Weight",
+        "Feet"
+      ],
+      "focus": "Case_Foam",
+      "view": "iso"
+    }
+  ],
+  "specs": [
+    [
+      "Layout",
+      "75%, 84 keys"
+    ],
+    [
+      "Switches",
+      "Low-profile linear, 45 gf, hot-swap"
+    ],
+    [
+      "Case",
+      "CNC aluminium, gasket mount"
+    ],
+    [
+      "Connection",
+      "Bluetooth, 2.4 GHz, USB-C"
+    ],
+    [
+      "Battery",
+      "4,000 mAh"
+    ],
+    [
+      "Size",
+      "31.7 × 12.7 × 2.2 cm"
+    ],
+    [
+      "Weight",
+      "780 g"
+    ]
+  ],
+  "compare": {
+    "person": false,
+    "items": [
+      {
+        "label": "Smartphone",
+        "size": [
+          0.0715,
+          0.147,
+          0.008
+        ]
+      }
+    ]
+  },
+  "sources": [],
+  "note": "Original concept product made for this demo. KEEL is not a real brand; specifications are illustrative.",
+  "startEdition": 0,
+  "baseEditionLast": true
+}
