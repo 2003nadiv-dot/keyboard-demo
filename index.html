@@ -21,6 +21,7 @@
   .tb{display:flex;gap:8px}
 
   .btn,.chip{font:inherit;color:var(--txt);background:rgba(255,255,255,.07);border:1px solid var(--line);border-radius:9px;padding:7px 12px;cursor:pointer;white-space:nowrap;transition:background .15s,border-color .15s}
+  a.btn{text-decoration:none;display:inline-block}
   .btn:hover,.chip:hover{background:rgba(255,255,255,.13)}
   .btn.pri{background:var(--acc);border-color:var(--acc);color:var(--accInk);font-weight:700}
   .chip{padding:5px 10px;font-size:12px;border-radius:999px}
@@ -63,6 +64,15 @@
   .sw{display:flex;align-items:center;gap:6px;color:var(--mut);font-size:12px;white-space:nowrap;flex:none}
   input[type=color]{width:36px;height:28px;border:1px solid var(--line);border-radius:7px;background:none;padding:1px;cursor:pointer;flex:none}
 
+  #bom{left:50%;top:64px;transform:translateX(-50%);width:min(560px,calc(100vw - 24px));max-height:calc(100vh - var(--dockH) - 100px);display:flex;flex-direction:column;padding:12px 16px 14px;z-index:7}
+  #bom.hide{display:none}
+  #bom .bomH{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+  #bom .x{background:none;border:0;color:inherit;font-size:22px;cursor:pointer;line-height:1}
+  #bom .bomS{overflow:auto;min-height:0}
+  #bom th{text-align:left;color:var(--mut);font-weight:600;font-size:12px;padding:4px 8px 6px 0;border-bottom:1px solid var(--line)}
+  #bom tr[data-id]{cursor:pointer} #bom tr[data-id]:hover td{background:rgba(255,255,255,.05)}
+  #bom td{padding:6px 8px 6px 0} #bom table.kv td:first-child{width:auto;color:inherit;white-space:nowrap}
+  #bom .lnk{color:var(--acc);text-decoration:none;font-weight:600} #bom .acts{margin-top:10px}
   #guide{left:50%;transform:translateX(-50%);bottom:calc(var(--dockH) + 18px);width:min(460px,calc(100vw - 24px));padding:12px 16px 14px;z-index:6}
   #guide .ghead{display:flex;justify-content:space-between;align-items:center;color:var(--acc);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
   #guide .gx{background:none;border:0;color:var(--mut);font-size:15px;cursor:pointer;padding:2px 4px}
@@ -99,6 +109,18 @@
     .dock .btn{padding:7px 10px}
     input[type=range]{min-width:90px}
   }
+  /* small phones: title on its own line, buttons in one scrollable row underneath (AR first) */
+  @media (max-width:600px){
+    .top{flex-direction:column;align-items:stretch;gap:8px;padding:10px 10px}
+    h1{font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    h1 small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .tb{overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none;gap:6px}
+    .tb::-webkit-scrollbar{display:none}
+    .tb .btn{flex:none;padding:6px 10px;font-size:12px}
+    #bAR{order:-1}
+    #parts,#info{top:96px;max-height:calc(100% - var(--dockH) - 128px)}
+    #bom{top:96px}
+  }
 </style>
 </head>
 <body data-config="product.json">
@@ -110,6 +132,7 @@
   <div class="tb">
     <button class="btn" id="tglParts" aria-pressed="true">Parts</button>
     <button class="btn" id="tglInfo" aria-pressed="true">Info</button>
+    <button class="btn hide" id="bBOM" aria-pressed="false">Spare parts</button>
     <button class="btn pri hide" id="bAR" title="See it at real size in your room"><span class="arL">View in your room</span><span class="arS">View in AR</span></button>
     <button class="btn" id="tglLite" aria-pressed="false" title="Lower quality for slower devices">Lite</button>
   </div>
@@ -117,6 +140,7 @@
 
 <aside id="parts" class="panel" aria-label="Parts list"></aside>
 <aside id="info" class="panel" aria-label="Part details and specs"><div id="sel"></div><div id="specs"></div></aside>
+<aside id="bom" class="panel hide" aria-label="Spare parts list"></aside>
 
 <div id="loading">Loading 3D model…<div class="bar"><i id="loadBar"></i></div></div>
 <div id="status" class="hide" role="alert"></div>
