@@ -7,3 +7,7 @@ Spin the keyboard, explode it layer by layer (keycaps, switches, plate, foam, PC
 KEEL is an original concept product made for this demo. It is not a real brand, and the specifications are illustrative.
 
 Built with three.js by Nadiv A. Available for custom 3D product viewers on Upwork.
+
+
+---
+© 2026 Flow Stack (Nadiv Anil). All rights reserved. See [LICENSE](LICENSE).
